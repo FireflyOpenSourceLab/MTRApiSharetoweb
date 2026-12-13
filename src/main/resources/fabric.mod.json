@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "mtrapisharetoweb",
+  "version": "${version}",
+  "name": "MTRApiSharetoweb",
+  "description": "把 MTR 的线路、车站与换乘关系、到站信息和服务器玩家列表，以 HTTP JSON 接口暴露在默认端口 25566 上。支持 MTR 3.x 与 4.x。",
+  "authors": [
+    "lichenghao"
+  ],
+  "contact": {
+    "repo": "https://github.com/lichenghao/MTRApiSharetoweb"
+  },
+  "license": "GPL-3.0",
+  "icon": "assets/mtrapisharetoweb/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.project.timemium.craft.neon.mtrapi.shared.library.mtrapisharetoweb.client.MTRApiSharetowebClient"
+    ],
+    "main": [
+      "com.project.timemium.craft.neon.mtrapi.shared.library.mtrapisharetoweb.MTRApiSharetoweb"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  },
+  "recommends": {
+    "mtr": "*"
+  }
+}
